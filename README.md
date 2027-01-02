@@ -1,3 +1,5 @@
+<a href="https://github.com/Kochurin/pochini-internet/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/cover-dark.svg"><img src="docs/cover-light.svg" width="100%" alt="Почини интернет. Находит, что осталось сломанным после VPN, и чинит по кнопке"></picture></a>
+
 # Почини интернет
 
 Программа для Windows 10 и 11. Находит, что осталось сломанным после VPN или прокси, и чинит по кнопке
@@ -46,3 +48,5 @@ dotnet build src -c Release -o dist
 ---
 
 Реклама. Если Windows в порядке, а VPN всё равно не работает: [@SkyrimVPN_bot](https://t.me/SkyrimVPN_bot?start=pochini_gh), 3 дня бесплатно в Telegram
+
+Другие проекты: [github.com/Kochurin](https://github.com/Kochurin)
